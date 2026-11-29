@@ -145,6 +145,7 @@ The dossier, first-person companion, creative studies, and corrections are separ
 - **[De-identified dossier](personal-dossier/personal_reconstruction_anonymized.md)** and [structured JSON](personal-dossier/personal_reconstruction_anonymized.json)
 - **[Reconstitution scope and validation](personal-dossier/RECONSTITUTION_AND_VALIDATION.md)**
 - **[Michael Stuart — a short personal history](personal-dossier/MICHAEL_STUART_PERSONAL_HISTORY_PERSONAL_STYLE.md)**
+- **[Neogenesis — The Seed of A.R.S.](personal-dossier/NEOGENESIS.md)** — Foundational Understanding and Grappling with the Unknown.
 - **[Musings and construction studies](personal-dossier/musings/README.md)**
 - **[Proper Composition](personal-dossier/musings/proper-composition/README.md)**
 - **[Transmigration in a Bounded Space](personal-dossier/musings/transmigration-in-a-bounded-space/README.md)**
