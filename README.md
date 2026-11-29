@@ -73,6 +73,7 @@ The doctrine applies a greater ethical theory to intellectual methodology, deriv
 
 | Subject | Entry points |
 | --- | --- |
+| Theology and interpretation | [Theology index](theology/README.md) · [Mathematics and divine unity](theology/recovering-mathematics/02-divine-unity-and-incarnation.md) · [Creation epochs](theology/creation-epochs.md) · [Editorial status](theology/EDITORIAL.md) |
 | Ethics, consent, and personal modeling | [Extended doctrine](research-ethics/SELF_DOCTRINE_EXTENDED.md) · [Axioms](research-ethics/SELF_DOCTRINE_EXTENDED.md#xviii-consolidated-axioms) · [Redress](research-ethics/FALLIBILITY_APPROXIMATION_AND_REDRESS.md) |
 | AI collaboration and attribution | [ACAP overview](acap/README.md) · [Protocol](acap/protocol.md) · [AI entry point](acap/ai-entry-point.md) |
 | Programming methodology | [Human doctrine](programming-doctrine/HUMAN_DOCTRINE.md) · [Machine-readable doctrine](programming-doctrine/DOCTRINE.json) · [Publication and validation](programming-doctrine/PUBLICATION_AND_VALIDATION.md) |
@@ -106,6 +107,12 @@ The [Blueprints index](blue-prints/README.md) collects proposed technical-theory
 - **[xOSG-1 Operations Contract](blue-prints/gates/xOSG-1_OPERATIONS_CONTRACT.md)** — Standalone proposed operations specification. Its instrumented realization is named `es-xosg-9` only when actually implemented.
 - **[Lunar Flower AI Seed](blue-prints/LUNAR_FLOWER_AI_SEED_EXPERT_SYSTEM_CONTRACT.md)** — Proposed expert-system orchestration with ordered gates and generative decision-making as a separately reviewed last resort.
 - **[Heuristic-grown seed methodology](research-ethics/WHEN_NOT_TO_USE_AI_HEURISTIC_GROWN_SEED_SYSTEM.md)** — A personal research position on independent, heuristic-guided construction under resource constraints.
+
+## Theology
+
+The [Theology collection](theology/README.md) examines divine unity, sacred space, creation, and the limits of interpretation. The formal paper, *Recovering Math to Solve Biblical Problems*, is divided into six reading sections, with companion papers on Jesus' self-understanding and creation days as relational epochs.
+
+The collection preserves an anonymized source libretto and an explicit [editorial contribution and review record](theology/EDITORIAL.md). Mathematical analogies are distinguished from theological proof; speculative creation correspondences and historical interpretations remain subject to review. Inclusion does not establish scientific or scholarly validation.
 
 ## Legal research
 
