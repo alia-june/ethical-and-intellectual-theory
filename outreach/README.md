@@ -4,7 +4,6 @@
 
 This section offers consent-first guidance for research and community settings, including member-controlled life-story preservation and the use—and deliberate non-use—of AI in ReShade shader development.
 
-- **[Practical, Self-Reliant Computing](practical-computing/README.md)**: a proposed Clubhouse and community education pilot on privacy, backups, and file recovery without an AI subscription.
 - **[Life Inventory](life-inventory/README.md)**: blank member and stewardship publications for a proposed, member-controlled life-story preservation workflow.
 - **[Before You Use AI — ReShade](reshade/README.md)**: the principal public guide.
 - **[Standalone HTML page](reshade/index.html)**: readable webpage source in this repository.
