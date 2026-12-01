@@ -122,6 +122,10 @@ The public [integrated architecture](legal-theory/integrity-of-legal-reasoning/A
 
 ## Outreach and current research
 
+### Practical, self-reliant computing
+
+[Practical, Self-Reliant Computing](outreach/practical-computing/README.md) is a continuing education and applied research proposal for Clubhouse and community settings. It pairs local software with beginner exercises in privacy, backups, and file recovery. The proposed pilot uses sample files and requires no AI subscription.
+
 ### Life Inventory outreach
 
 [Life Inventory](outreach/life-inventory/README.md) provides blank, member-controlled materials for preserving a chosen account of life, presence, history, arts, works, embodied experience, knowledge, and hope. The workflow remains proposed, is not approved for live member intake, and does not represent DMH, Clubhouse International, or an individual clubhouse.
