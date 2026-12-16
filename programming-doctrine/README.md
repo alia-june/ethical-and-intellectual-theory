@@ -19,6 +19,14 @@ These are intended applications. The retained runnable example demonstrates one 
 - [Publication and validation account](PUBLICATION_AND_VALIDATION.md).
 - [Public payload integrity manifest](MANIFEST.sha256).
 
+## Functional invariant registry
+
+- [Human-readable invariant registry](invariants/INVARIANTS.md) — 169 candidate synthesis entries grouped by programming function.
+- [Machine-readable invariant registry](invariants/INVARIANTS.json) — equivalent structured statements, evidence classifications and neutral source references.
+- [Invariant registry structural schema](invariants/INVARIANTS.schema.json).
+
+The supplement preserves the original doctrine and separates direct requirements, accepted theory, scoped preferences, proposed extensions and unresolved leads. It does not establish runtime compliance or grant production clearance. The original publication and validation account describes the historical edition; its validation claims do not automatically extend to this supplement.
+
 ## Scope
 
 The doctrine connects purpose, function, meaning, decomposition, explicit relationships, project contracts, methods, construction, code, and bounded evidence. It preserves sentinels and system exception responsibility, continuing-object and version-pinned references, target-specific compilation requirements, amorphous construction, resource accounting, uncertain interactions, research, and handoff.

@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Functional invariant registry — structural contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "edition",
+    "status",
+    "notes",
+    "status_dictionary",
+    "initialization_order",
+    "functions",
+    "records",
+    "counts"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "edition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "const": "CANDIDATE_PUBLICATION_REVIEW"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "status_dictionary": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "initialization_order": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 6,
+      "maxItems": 6
+    },
+    "functions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "function",
+          "title",
+          "count"
+        ],
+        "properties": {
+          "function": {
+            "enum": [
+              "CONSTRUCTION",
+              "STORAGE",
+              "STATES",
+              "CONFIDENTIALITY",
+              "COMPUTATION",
+              "ACCOUNTING",
+              "FAILURE",
+              "REFERENCES",
+              "PRESERVATION",
+              "CHANGE",
+              "PERMISSIONS",
+              "ADMISSION",
+              "REASONING",
+              "ASSURANCE",
+              "COMPOSITION",
+              "TARGETS",
+              "SEARCH"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "minItems": 17,
+      "maxItems": 17
+    },
+    "records": {
+      "type": "array",
+      "minItems": 169,
+      "maxItems": 169,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "identifier",
+          "function",
+          "basis_status",
+          "title",
+          "statement",
+          "source_reference",
+          "adoption",
+          "implementation",
+          "publication"
+        ],
+        "properties": {
+          "identifier": {
+            "type": "string",
+            "pattern": "^SYNTHESIS::[A-Z]+-[0-9]{3}$"
+          },
+          "function": {
+            "enum": [
+              "CONSTRUCTION",
+              "STORAGE",
+              "STATES",
+              "CONFIDENTIALITY",
+              "COMPUTATION",
+              "ACCOUNTING",
+              "FAILURE",
+              "REFERENCES",
+              "PRESERVATION",
+              "CHANGE",
+              "PERMISSIONS",
+              "ADMISSION",
+              "REASONING",
+              "ASSURANCE",
+              "COMPOSITION",
+              "TARGETS",
+              "SEARCH"
+            ]
+          },
+          "basis_status": {
+            "enum": [
+              "HUMAN",
+              "HUMAN-HISTORICAL",
+              "CANON",
+              "PREFERENCE",
+              "THEORY",
+              "OPTIONAL-THEORY",
+              "CONDITIONAL",
+              "DEFERRED",
+              "SCOPED",
+              "SCOPED-PROPOSAL",
+              "PROPOSAL",
+              "SCOPED-LEAD",
+              "LEAD"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "statement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_reference": {
+            "type": "string",
+            "pattern": "^REFERENCE-[0-9]{3}$"
+          },
+          "adoption": {
+            "const": "NO_NEW_ADOPTION"
+          },
+          "implementation": {
+            "const": "NOT_QUALIFIED_BY_SYNTHESIS"
+          },
+          "publication": {
+            "const": "LOCKED"
+          }
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "records",
+        "functions",
+        "by_status"
+      ],
+      "properties": {
+        "records": {
+          "const": 169
+        },
+        "functions": {
+          "const": 17
+        },
+        "by_status": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  }
+}
