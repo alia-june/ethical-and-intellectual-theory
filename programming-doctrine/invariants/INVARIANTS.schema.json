@@ -24,7 +24,7 @@
       "minLength": 1
     },
     "status": {
-      "const": "CANDIDATE_PUBLICATION_REVIEW"
+      "const": "MIXED_STATUS_DESCRIPTIVE_REGISTRY"
     },
     "notes": {
       "type": "array",
@@ -97,8 +97,8 @@
     },
     "records": {
       "type": "array",
-      "minItems": 169,
-      "maxItems": 169,
+      "minItems": 170,
+      "maxItems": 170,
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -169,7 +169,10 @@
             "pattern": "^REFERENCE-[0-9]{3}$"
           },
           "adoption": {
-            "const": "NO_NEW_ADOPTION"
+            "enum": [
+              "NO_NEW_ADOPTION",
+              "USER_ESTABLISHED_DIRECTIVE_LOCKED"
+            ]
           },
           "implementation": {
             "const": "NOT_QUALIFIED_BY_SYNTHESIS"
@@ -177,7 +180,41 @@
           "publication": {
             "const": "LOCKED"
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "identifier": {
+                  "const": "SYNTHESIS::FUNDAMENTAL-006"
+                }
+              },
+              "required": [
+                "identifier"
+              ]
+            },
+            "then": {
+              "properties": {
+                "adoption": {
+                  "const": "USER_ESTABLISHED_DIRECTIVE_LOCKED"
+                },
+                "basis_status": {
+                  "const": "HUMAN"
+                },
+                "title": {
+                  "const": "Full Human-Readable Identifier Expansion Invariant"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "adoption": {
+                  "const": "NO_NEW_ADOPTION"
+                }
+              }
+            }
+          }
+        ]
       }
     },
     "counts": {
@@ -190,7 +227,7 @@
       ],
       "properties": {
         "records": {
-          "const": 169
+          "const": 170
         },
         "functions": {
           "const": 17

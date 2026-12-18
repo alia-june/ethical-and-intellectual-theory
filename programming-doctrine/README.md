@@ -21,11 +21,13 @@ These are intended applications. The retained runnable example demonstrates one 
 
 ## Functional invariant registry
 
-- [Human-readable invariant registry](invariants/INVARIANTS.md) — 169 candidate synthesis entries grouped by programming function.
+- [Human-readable invariant registry](invariants/INVARIANTS.md) — 170 mixed-status records grouped by programming function.
 - [Machine-readable invariant registry](invariants/INVARIANTS.json) — equivalent structured statements, evidence classifications and neutral source references.
 - [Invariant registry structural schema](invariants/INVARIANTS.schema.json).
 
 The supplement preserves the original doctrine and separates direct requirements, accepted theory, scoped preferences, proposed extensions and unresolved leads. It does not establish runtime compliance or grant production clearance. The original publication and validation account describes the historical edition; its validation claims do not automatically extend to this supplement.
+
+**Locked User-Established Directive — Full Human-Readable Identifier Expansion Invariant (December 17, 2026):** Never reduce any name to a single letter; never write any bare opaque alphanumeric code without expanding its full plain-English meaning inline. This applies across responses, specifications, tables, mathematical expressions and future code. See the [complete invariant](invariants/INVARIANTS.md#full-human-readable-identifier-expansion-invariant-synthesisfundamental-006). The Global Production Gate remains closed; publication is not operational activation.
 
 ## Scope
 

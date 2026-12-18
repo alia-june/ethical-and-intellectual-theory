@@ -1,14 +1,15 @@
 {
   "title": "Programming Doctrine — Functional Invariant Registry",
-  "edition": "2026-12-16 candidate",
-  "status": "CANDIDATE_PUBLICATION_REVIEW",
+  "edition": "2026-12-17 mixed-status edition",
+  "status": "MIXED_STATUS_DESCRIPTIVE_REGISTRY",
   "notes": [
-    "This is a function-organized projection of 169 synthesized records; it is not an exhaustive historical inventory.",
+    "This is a function-organized projection of 170 synthesized records; it is not an exhaustive historical inventory.",
     "The existing 159-record doctrine is not replaced. The synthesis includes direct requirements, existing obligations, optional theory, scoped practices, proposals and unresolved leads.",
     "No additional adoption, proof, implementation qualification or operational activation follows from inclusion.",
     "Public source references are neutral editorial aliases; the private source crosswalk, source occurrences and underlying historical catalog remain in the preserved research record. Aliases are not independent attestations.",
     "The separate reported architectural registry was not available at record level and is not included in the count.",
-    "Language-specific constraints and native interface requirements must be examined explicitly; unresolved exceptions do not silently waive the requirements."
+    "Language-specific constraints and native interface requirements must be examined explicitly; unresolved exceptions do not silently waive the requirements.",
+    "The Full Human-Readable Identifier Expansion Invariant is a locked User-Established Directive dated December 17, 2026. It is binding by direct user establishment, not by inclusion in this descriptive registry. Historical records remain preserved without retrospective implementation qualification. Publication of the directive does not open the Global Production Gate or authorize additional releases."
   ],
   "status_dictionary": {
     "HUMAN": "Direct current human requirement",
@@ -37,7 +38,7 @@
     {
       "function": "CONSTRUCTION",
       "title": "Program design, construction and readability",
-      "count": 14
+      "count": 15
     },
     {
       "function": "STORAGE",
@@ -140,6 +141,17 @@
       "statement": "Programmer-controlled names, abbreviations, contractions, variables, named values and acronyms must be human-readable and at least five characters; externally mandated spellings and literal semantics require boundary review, not silent renaming.",
       "source_reference": "REFERENCE-004",
       "adoption": "NO_NEW_ADOPTION",
+      "implementation": "NOT_QUALIFIED_BY_SYNTHESIS",
+      "publication": "LOCKED"
+    },
+    {
+      "identifier": "SYNTHESIS::FUNDAMENTAL-006",
+      "function": "CONSTRUCTION",
+      "basis_status": "HUMAN",
+      "title": "Full Human-Readable Identifier Expansion Invariant",
+      "statement": "Never reduce any name to a single letter and never write any bare opaque alphanumeric code without expanding its full plain-English meaning inline. This locked User-Established Directive applies across all responses, specifications, tables, mathematical expressions and future code, including formal logic and machine-readable representations. Retain exact historical or externally mandated identifiers with their established full meanings inline rather than silently renaming them. If a meaning is not established, explicitly mark it unresolved; never invent an expansion. A separate glossary alone does not satisfy inline expansion. The existing descriptive naming and minimum five-character requirements remain applicable; a character count alone does not establish human readability.",
+      "source_reference": "REFERENCE-170",
+      "adoption": "USER_ESTABLISHED_DIRECTIVE_LOCKED",
       "implementation": "NOT_QUALIFIED_BY_SYNTHESIS",
       "publication": "LOCKED"
     },
@@ -1982,10 +1994,10 @@
     }
   ],
   "counts": {
-    "records": 169,
+    "records": 170,
     "functions": 17,
     "by_status": {
-      "HUMAN": 4,
+      "HUMAN": 5,
       "HUMAN-HISTORICAL": 4,
       "CANON": 43,
       "PREFERENCE": 5,

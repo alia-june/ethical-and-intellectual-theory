@@ -1,12 +1,12 @@
 # Programming Doctrine — Functional Invariant Registry
 
-**Candidate edition · 2026-12-16 · 169 records**
+**Mixed-status edition · 2026-12-17 · 170 records**
 
 Human-authored theory and direction; AI-assisted consolidation and functional organization. The registry is a descriptive supplement to the original doctrine. It distinguishes binding instructions in their stated scope from accepted theory, engineering preferences, deferred claims and research candidates.
 
 ## Fundamental construction requirements
 
-The direct current instructions require commentary for every nonblank code line, clearance of assigned memory before use, and clearance followed by typed sentinel assignment before operational assignment. Historical naming and delivered JSON requirements retain their recorded scope.
+The direct current instructions require commentary for every nonblank code line, clearance of assigned memory before use, and clearance followed by typed sentinel assignment before operational assignment. Historical naming and delivered JavaScript Object Notation (JSON) requirements retain their recorded scope. The Full Human-Readable Identifier Expansion Invariant is now a locked User-Established Directive: names must never be reduced to single letters, and opaque alphanumeric identifiers require their full established plain-English meaning inline across every representational domain.
 
 ### Initialization order
 
@@ -25,7 +25,7 @@ Clearance, sentinel assignment, operational initialization and admission are dis
 
 | Function | Records |
 |---|---:|
-| Program design, construction and readability | 14 |
+| Program design, construction and readability | 15 |
 | Memory ownership, clearance and initialization | 11 |
 | Typed states and sentinel semantics | 12 |
 | Confidentiality and controlled information flow | 6 |
@@ -42,7 +42,7 @@ Clearance, sentinel assignment, operational initialization and admission are dis
 | Architecture, composition and responsibility | 7 |
 | Restricted implementation profiles | 4 |
 | Search, path selection and traversal | 16 |
-| **Total** | **169** |
+| **Total** | **170** |
 
 ## Status key
 
@@ -62,9 +62,9 @@ Clearance, sentinel assignment, operational initialization and admission are dis
 
 ## Scope and evidence limits
 
-- This is a function-organized projection of 169 synthesized records; it is not an exhaustive historical inventory.
+- This is a function-organized projection of 170 synthesized records; it is not an exhaustive historical inventory.
 - The existing 159-record doctrine is not replaced. The synthesis includes direct requirements, existing obligations, optional theory, scoped practices, proposals and unresolved leads.
-- No additional adoption, proof, implementation qualification or operational activation follows from inclusion.
+- No additional adoption, proof, implementation qualification or operational activation follows from inclusion. The Full Human-Readable Identifier Expansion Invariant is binding by direct user establishment, not by its appearance in this registry. Historical records are preserved; no retrospective compliance claim is made.
 - Public source references are neutral editorial aliases; the private source crosswalk, source occurrences and underlying historical catalog remain in the preserved research record. Aliases are not independent attestations.
 - The separate reported architectural registry was not available at record level and is not included in the count.
 - Language-specific constraints and native interface requirements must be examined explicitly; unresolved exceptions do not silently waive the requirements.
@@ -82,6 +82,20 @@ Every nonblank source line must have meaningful, language-valid commentary, incl
 Programmer-controlled names, abbreviations, contractions, variables, named values and acronyms must be human-readable and at least five characters; externally mandated spellings and literal semantics require boundary review, not silent renaming.
 
 **Basis:** HUMAN-HISTORICAL · **Source reference:** `REFERENCE-004`
+
+### Full Human-Readable Identifier Expansion Invariant (SYNTHESIS::FUNDAMENTAL-006)
+
+Never reduce any name to a single letter and never write any bare opaque alphanumeric code without expanding its full plain-English meaning inline. This locked User-Established Directive applies across all responses, specifications, tables, mathematical expressions and future code, including formal logic and machine-readable representations. Retain exact historical or externally mandated identifiers with their established full meanings inline rather than silently renaming them. If a meaning is not established, explicitly mark it unresolved; never invent an expansion. A separate glossary alone does not satisfy inline expansion. The existing descriptive naming and minimum five-character requirements remain applicable; a character count alone does not establish human readability.
+
+**Authority and adoption:** User-Established Directive — LOCKED. **Basis:** Direct current human requirement (HUMAN). **Source:** Neutral source-reference record 170 (`REFERENCE-170`), December 17, 2026. **Implementation:** Not qualified by synthesis.
+
+Examples of inline expansion supplied by the user:
+
+- Programming Doctrine Principle 27: Whole-Word Naming (P27).
+- Programming Verification Invariant 05: Human-Legible Naming (PVI-05).
+- Comparative Audit Finding 21: Memory Descriptor List Page-Protection Support (F21).
+
+The examples illustrate the required presentation; they do not rename existing historical records. The Global Production Gate remains closed. Publication of this directive does not activate software or confer further publication authority.
 
 ### PROGRAMMING-001 — Meaning before construction
 
