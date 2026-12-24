@@ -1,12 +1,12 @@
 # Programming Doctrine — Functional Invariant Registry
 
-**Mixed-status edition · 2026-12-17 · 170 records**
+**Mixed-status edition · 2026-12-24 · 170 records**
 
 Human-authored theory and direction; AI-assisted consolidation and functional organization. The registry is a descriptive supplement to the original doctrine. It distinguishes binding instructions in their stated scope from accepted theory, engineering preferences, deferred claims and research candidates.
 
 ## Fundamental construction requirements
 
-The direct current instructions require commentary for every nonblank code line, clearance of assigned memory before use, and clearance followed by typed sentinel assignment before operational assignment. Historical naming and delivered JavaScript Object Notation (JSON) requirements retain their recorded scope. The Full Human-Readable Identifier Expansion Invariant is now a locked User-Established Directive: names must never be reduced to single letters, and opaque alphanumeric identifiers require their full established plain-English meaning inline across every representational domain.
+The direct current instructions require commentary for every nonblank code line, clearance of assigned memory before use, and clearance followed by typed sentinel assignment before operational assignment. Descriptive naming now incorporates the December 24, 2026 user clarification on lexical integrity, functional semantics, compositional legibility, and Visual Semantic Glue. Historical delivered JavaScript Object Notation (JSON) requirements retain their recorded scope. The Full Human-Readable Identifier Expansion Invariant is now a locked User-Established Directive: names must never be reduced to single letters, and opaque alphanumeric identifiers require their full established plain-English meaning inline across every representational domain.
 
 ### Initialization order
 
@@ -68,6 +68,7 @@ Clearance, sentinel assignment, operational initialization and admission are dis
 - Public source references are neutral editorial aliases; the private source crosswalk, source occurrences and underlying historical catalog remain in the preserved research record. Aliases are not independent attestations.
 - The separate reported architectural registry was not available at record level and is not included in the count.
 - Language-specific constraints and native interface requirements must be examined explicitly; unresolved exceptions do not silently waive the requirements.
+- The December 24, 2026 user clarification and specific publication authorization consolidate lexical integrity, functional semantics, compositional legibility, and Visual Semantic Glue into the existing Descriptive identifiers invariant (SYNTHESIS::FUNDAMENTAL-004). Its neutral source reference retains the historical basis; the amended requirement reflects the direct current user direction. The locked Full Human-Readable Identifier Expansion Invariant remains in force with its length cross-reference aligned. This documentary amendment does not open the Global Production Gate or confer operational activation.
 
 ## Program design, construction and readability
 
@@ -79,13 +80,23 @@ Every nonblank source line must have meaningful, language-valid commentary, incl
 
 ### FUNDAMENTAL-004 — Descriptive identifiers
 
-Programmer-controlled names, abbreviations, contractions, variables, named values and acronyms must be human-readable and at least five characters; externally mandated spellings and literal semantics require boundary review, not silent renaming.
+Programmer-controlled names, abbreviations, contractions, variables, named values, acronyms, and other identifiers requiring printable labels must follow the functions and semantic roles of the constituents they identify, and must be immediately human-legible and semantically unambiguous wherever labeling constraints apply.
 
-**Basis:** HUMAN-HISTORICAL · **Source reference:** `REFERENCE-004`
+A complete label must contain at least five lexical characters, except when the entire label is a complete atomic word. In a compound or phrasal label, each lexical component must contain at least three characters and the complete identifier must contain at least five lexical characters. These minima are lower bounds, not reduction targets. Ambiguous contractions must be extended or replaced by complete words until the intended meaning is immediately distinguishable; for example, SEC alone does not distinguish second, security, and secret. Concatenation, capitalization, and separator conventions are not mandated: camel case, Pascal case, kebab case, snake case, dot notation, and other locally appropriate forms are permitted. Separators do not satisfy lexical length requirements.
+
+The label shall follow function and semantic role. Its linguistic form may be verbal, adjectival, adverbial, substantive, subjective, objective, reflexive, relational, conditional, or another appropriate form according to the constituent's meaning. No particular grammatical construction is universally mandated. An operation's name must describe its intended effect upon the affected variable, value, object, system, or other constituent and cooperate with the labels of those constituents to assign immediately legible meaning to the composed construction. Names must distinguish material effects and must not assert unestablished behavior. Labels may rely on established local semantic context without unnecessary repetition; a descriptive name is a semantic contract, not evidence of fulfillment.
+
+Program constructions shall exploit predefined labels and their established meanings, and be arranged to maximize human legibility without sacrificing function, functional correctness, or required operational properties. Ordering, decomposition, grouping, relationships, expressions, control flow, and visual structure may all contribute to legibility. The purpose is to communicate operational meaning, not to impose natural-language syntax or minimize line count.
+
+Visual Semantic Glue is permitted: macros, dummy strings, comments, annotations, compiler-ignored constructs, and other supplementary structural markers may be used to communicate relationships, transitions, intentions, and boundaries. Use them sparingly where sufficient or extensively where the program warrants it. They must not disguise effects, misrepresent documentary assertions as enforcement, or compromise correct behavior. Where they are intended to be inert, establish their operational inertness for the actual language, compiler or interpreter, target, and configuration; macros, strings, and annotations are not inherently inert.
+
+Externally mandated spellings and literal semantics require boundary review, not silent renaming. This rule does not waive the Full Human-Readable Identifier Expansion Invariant.
+
+**Basis:** HUMAN — direct user clarification, December 24, 2026. **Historical source reference:** `REFERENCE-004`.
 
 ### Full Human-Readable Identifier Expansion Invariant (SYNTHESIS::FUNDAMENTAL-006)
 
-Never reduce any name to a single letter and never write any bare opaque alphanumeric code without expanding its full plain-English meaning inline. This locked User-Established Directive applies across all responses, specifications, tables, mathematical expressions and future code, including formal logic and machine-readable representations. Retain exact historical or externally mandated identifiers with their established full meanings inline rather than silently renaming them. If a meaning is not established, explicitly mark it unresolved; never invent an expansion. A separate glossary alone does not satisfy inline expansion. The existing descriptive naming and minimum five-character requirements remain applicable; a character count alone does not establish human readability.
+Never reduce any name to a single letter and never write any bare opaque alphanumeric code without expanding its full plain-English meaning inline. This locked User-Established Directive applies across all responses, specifications, tables, mathematical expressions and future code, including formal logic and machine-readable representations. Retain exact historical or externally mandated identifiers with their established full meanings inline rather than silently renaming them. If a meaning is not established, explicitly mark it unresolved; never invent an expansion. A separate glossary alone does not satisfy inline expansion. The descriptive identifier requirements remain applicable, including the complete atomic-word exception, the minimum three-character compound components, the minimum five-character complete compound label, and immediate semantic legibility. These length exceptions do not authorize reducing names to single letters or omitting the established inline expansion of opaque identifiers; a character count alone does not establish human readability.
 
 **Authority and adoption:** User-Established Directive — LOCKED. **Basis:** Direct current human requirement (HUMAN). **Source:** Neutral source-reference record 170 (`REFERENCE-170`), December 17, 2026. **Implementation:** Not qualified by synthesis.
 
