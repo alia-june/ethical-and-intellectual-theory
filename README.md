@@ -11,6 +11,8 @@ IF a required reference fails to resolve THEN stop the dependent step AND report
 
 The catalog is a dated, read-only directory of public entry points. It is not runtime control, current-source verification, or permission to construct a personal methodological profile.
 
+# Research Ethics, Programming Doctrine and System Governance
+
 <div align="center">
 
 <p><sub>PERSONAL RESEARCH ETHICS · INTELLECTUAL METHODOLOGY · CONSENT</sub></p>
